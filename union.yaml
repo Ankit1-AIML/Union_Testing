@@ -1,0 +1,11 @@
+admin:
+  authType: DeviceFlow
+  endpoint: dns:///colgate.hosted.unionai.cloud
+
+image:
+  builder: local
+
+task:
+  domain: development
+  org: colgate
+  project: flytesnacks
